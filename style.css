@@ -1,0 +1,21 @@
+#bTheme{
+    
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    width: 40px;
+    height: 40;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.dark-mode {
+    background-color: #121212;
+    color: #fff;
+
+}
+.light-mode {
+    background-color: #fff;
+    color: #000000;
+}
